@@ -1,0 +1,112 @@
+/* ==========================================================================
+   NovaCart Design System Tokens
+   Brand Identity: Original Enterprise Marketplace Palette & Scale
+   ========================================================================== */
+
+:root {
+  /* Brand & Surface Palette */
+  --nc-navy-950: #0f172a;
+  --nc-navy-header: #131e30;
+  --nc-navy-800: #1e293b;
+  --nc-navy-700: #334155;
+
+  --nc-blue-600: #2563eb;
+  --nc-blue-700: #1d4ed8;
+  --nc-blue-50: #eff6ff;
+  --nc-blue-100: #dbeafe;
+
+  --nc-amber-500: #f59e0b;
+  --nc-amber-600: #d97706;
+  --nc-amber-50: #fffbeb;
+  --nc-orange-500: #f97316;
+  --nc-orange-600: #ea580c;
+
+  --nc-bg: #f1f5f9;
+  --nc-bg-subtle: #f8fafc;
+  --nc-surface: #ffffff;
+  --nc-surface-muted: #f8fafc;
+
+  --nc-text-primary: #111827;
+  --nc-text-secondary: #64748b;
+  --nc-text-muted: #94a3b8;
+  --nc-text-inverse: #ffffff;
+
+  --nc-border: #e2e8f0;
+  --nc-border-strong: #cbd5e1;
+
+  --nc-success: #16a34a;
+  --nc-success-bg: #dcfce7;
+  --nc-success-text: #166534;
+
+  --nc-warning: #d97706;
+  --nc-warning-bg: #fef3c7;
+  --nc-warning-text: #92400e;
+
+  --nc-error: #dc2626;
+  --nc-error-bg: #fee2e2;
+  --nc-error-text: #991b1b;
+
+  --nc-info: #0284c7;
+  --nc-info-bg: #e0f2fe;
+  --nc-info-text: #075985;
+
+  /* Typography */
+  --nc-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --nc-font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --nc-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --nc-text-xs: 0.75rem;      /* 12px */
+  --nc-text-sm: 0.8125rem;    /* 13px */
+  --nc-text-base: 0.875rem;   /* 14px */
+  --nc-text-md: 0.9375rem;    /* 15px */
+  --nc-text-lg: 1.0625rem;    /* 17px */
+  --nc-text-xl: 1.25rem;      /* 20px */
+  --nc-text-2xl: 1.5rem;      /* 24px */
+  --nc-text-3xl: 1.875rem;    /* 30px */
+
+  /* Spacing Scale */
+  --nc-space-1: 0.25rem;
+  --nc-space-2: 0.5rem;
+  --nc-space-3: 0.75rem;
+  --nc-space-4: 1rem;
+  --nc-space-5: 1.25rem;
+  --nc-space-6: 1.5rem;
+  --nc-space-8: 2rem;
+  --nc-space-10: 2.5rem;
+  --nc-space-12: 3rem;
+
+  /* Border Radii */
+  --nc-radius-xs: 4px;
+  --nc-radius-sm: 6px;
+  --nc-radius-md: 8px;
+  --nc-radius-lg: 12px;
+  --nc-radius-xl: 16px;
+  --nc-radius-pill: 9999px;
+
+  /* Elevation / Shadows */
+  --nc-shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --nc-shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --nc-shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08), 0 2px 4px rgba(15, 23, 42, 0.04);
+  --nc-shadow-lg: 0 10px 25px rgba(15, 23, 42, 0.12), 0 4px 10px rgba(15, 23, 42, 0.05);
+  --nc-shadow-focus: 0 0 0 3px rgba(37, 99, 235, 0.28);
+
+  /* Z-index Scale */
+  --nc-z-base: 1;
+  --nc-z-sticky: 20;
+  --nc-z-header: 100;
+  --nc-z-megamenu: 120;
+  --nc-z-dropdown: 150;
+  --nc-z-drawer: 200;
+  --nc-z-modal: 300;
+  --nc-z-toast: 400;
+
+  /* Transitions */
+  --nc-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --nc-duration-fast: 140ms;
+  --nc-duration-base: 220ms;
+  --nc-duration-slow: 340ms;
+
+  /* Breakpoints Reference (for media queries)
+     xs: 320px, sm: 576px, md: 768px, lg: 1024px, xl: 1280px, xxl: 1440px */
+  --nc-container-max: 1440px;
+}

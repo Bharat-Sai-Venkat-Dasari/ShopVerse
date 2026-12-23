@@ -1,0 +1,896 @@
+{
+  "categories": [
+    {
+      "id": "CAT001",
+      "name": "Smartphones",
+      "slug": "smartphones",
+      "description": "Latest 5G flagship, mid-range, and value smartphones with bank offers.",
+      "image": "/images/categories/cat-01.webp",
+      "displayOrder": 1,
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "id": "CAT002",
+      "name": "Laptops",
+      "slug": "laptops",
+      "description": "Ultrabooks, creator notebooks, and high-refresh gaming laptops.",
+      "image": "/images/categories/cat-02.webp",
+      "displayOrder": 2,
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "id": "CAT003",
+      "name": "Computers & Accessories",
+      "slug": "computers-accessories",
+      "description": "Monitors, mechanical keyboards, mice, SSDs, routers, and hubs.",
+      "image": "/images/categories/cat-03.webp",
+      "displayOrder": 3,
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "id": "CAT004",
+      "name": "Electronics",
+      "slug": "electronics",
+      "description": "Audio gear, tablets, smartwatches, speakers, and power accessories.",
+      "image": "/images/categories/cat-04.webp",
+      "displayOrder": 4,
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "id": "CAT005",
+      "name": "Televisions",
+      "slug": "televisions",
+      "description": "4K OLED, QLED, and Ultra HD Smart TVs plus home theater soundbars.",
+      "image": "/images/categories/cat-05.webp",
+      "displayOrder": 5,
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "id": "CAT006",
+      "name": "Home Appliances",
+      "slug": "home-appliances",
+      "description": "Energy-efficient washing machines, refrigerators, inverter ACs, and microwaves.",
+      "image": "/images/categories/cat-06.webp",
+      "displayOrder": 6,
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "id": "CAT007",
+      "name": "Men's Fashion",
+      "slug": "mens-fashion",
+      "description": "Contemporary shirts, polos, jackets, denim, and ethnic menswear.",
+      "image": "/images/categories/cat-07.webp",
+      "displayOrder": 7,
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "id": "CAT008",
+      "name": "Women's Fashion",
+      "slug": "womens-fashion",
+      "description": "Dresses, tops, ethnic wear, handbags, and fashion jewellery.",
+      "image": "/images/categories/cat-08.webp",
+      "displayOrder": 8,
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "id": "CAT009",
+      "name": "Kids' Fashion",
+      "slug": "kids-fashion",
+      "description": "Comfortable cotton tees, hoodies, kids footwear, and school bags.",
+      "image": "/images/categories/cat-09.webp",
+      "displayOrder": 9,
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "id": "CAT010",
+      "name": "Footwear",
+      "slug": "footwear",
+      "description": "Running shoes, lifestyle sneakers, heels, and everyday sandals.",
+      "image": "/images/categories/cat-10.webp",
+      "displayOrder": 10,
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "id": "CAT011",
+      "name": "Beauty & Personal Care",
+      "slug": "beauty-personal-care",
+      "description": "Skincare, luxury fragrances, makeup essentials, and grooming kits.",
+      "image": "/images/categories/cat-11.webp",
+      "displayOrder": 11,
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "id": "CAT012",
+      "name": "Home & Kitchen",
+      "slug": "home-kitchen",
+      "description": "Cookware, mixers, dining essentials, lamps, and modern home decor.",
+      "image": "/images/categories/cat-12.webp",
+      "displayOrder": 12,
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "id": "CAT013",
+      "name": "Furniture",
+      "slug": "furniture",
+      "description": "Solid wood beds, living room sofas, ergonomic chairs, and side tables.",
+      "image": "/images/categories/cat-13.webp",
+      "displayOrder": 13,
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "id": "CAT014",
+      "name": "Grocery",
+      "slug": "grocery",
+      "description": "Fresh produce, gourmet staples, coffee, oils, honey, and daily pantry needs.",
+      "image": "/images/categories/cat-14.webp",
+      "displayOrder": 14,
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "id": "CAT015",
+      "name": "Sports & Fitness",
+      "slug": "sports-fitness",
+      "description": "Cricket gear, badminton, football, basketball, tennis, and fitness equipment.",
+      "image": "/images/categories/cat-15.webp",
+      "displayOrder": 15,
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "id": "CAT016",
+      "name": "Books & Stationery",
+      "slug": "books-stationery",
+      "description": "Bestselling books, executive notebooks, fountain pens, and office stationery.",
+      "image": "/images/categories/cat-16.webp",
+      "displayOrder": 16,
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "id": "CAT017",
+      "name": "Toys & Gaming",
+      "slug": "toys-gaming",
+      "description": "Gaming consoles, controllers, headsets, building blocks, and board games.",
+      "image": "/images/categories/cat-17.webp",
+      "displayOrder": 17,
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "id": "CAT018",
+      "name": "Automotive Accessories",
+      "slug": "automotive-accessories",
+      "description": "Dashcams, riding helmets, tire inflators, car mounts, and bike care.",
+      "image": "/images/categories/cat-18.webp",
+      "displayOrder": 18,
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "id": "CAT019",
+      "name": "Watches & Accessories",
+      "slug": "watches-accessories",
+      "description": "Automatic chronographs, dress watches, smart wearables, and sunglasses.",
+      "image": "/images/categories/cat-19.webp",
+      "displayOrder": 19,
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "id": "CAT020",
+      "name": "Travel & Luggage",
+      "slug": "travel-luggage",
+      "description": "Hardshell cabin trolleys, trekking rucksacks, and laptop travel backpacks.",
+      "image": "/images/categories/cat-20.webp",
+      "displayOrder": 20,
+      "isActive": true,
+      "isFeatured": false
+    }
+  ],
+  "subcategories": [
+    {
+      "id": "SUB001",
+      "categoryId": "CAT001",
+      "name": "Flagship Smartphones",
+      "slug": "flagship-smartphones",
+      "isActive": true
+    },
+    {
+      "id": "SUB002",
+      "categoryId": "CAT001",
+      "name": "5G Mid-Range Phones",
+      "slug": "5g-mid-range-phones",
+      "isActive": true
+    },
+    {
+      "id": "SUB003",
+      "categoryId": "CAT001",
+      "name": "Budget Smartphones",
+      "slug": "budget-smartphones",
+      "isActive": true
+    },
+    {
+      "id": "SUB004",
+      "categoryId": "CAT002",
+      "name": "Ultrabooks & Thin Laptops",
+      "slug": "ultrabooks-thin-laptops",
+      "isActive": true
+    },
+    {
+      "id": "SUB005",
+      "categoryId": "CAT002",
+      "name": "Gaming Laptops",
+      "slug": "gaming-laptops",
+      "isActive": true
+    },
+    {
+      "id": "SUB006",
+      "categoryId": "CAT002",
+      "name": "Business & Student Laptops",
+      "slug": "business-student-laptops",
+      "isActive": true
+    },
+    {
+      "id": "SUB007",
+      "categoryId": "CAT003",
+      "name": "Monitors & Displays",
+      "slug": "monitors-displays",
+      "isActive": true
+    },
+    {
+      "id": "SUB008",
+      "categoryId": "CAT003",
+      "name": "Keyboards & Mice",
+      "slug": "keyboards-mice",
+      "isActive": true
+    },
+    {
+      "id": "SUB009",
+      "categoryId": "CAT003",
+      "name": "Storage & Networking",
+      "slug": "storage-networking",
+      "isActive": true
+    },
+    {
+      "id": "SUB010",
+      "categoryId": "CAT004",
+      "name": "Headphones & Earbuds",
+      "slug": "headphones-earbuds",
+      "isActive": true
+    },
+    {
+      "id": "SUB011",
+      "categoryId": "CAT004",
+      "name": "Tablets & E-Readers",
+      "slug": "tablets-ereaders",
+      "isActive": true
+    },
+    {
+      "id": "SUB012",
+      "categoryId": "CAT004",
+      "name": "Smart Speakers & Chargers",
+      "slug": "smart-speakers-chargers",
+      "isActive": true
+    },
+    {
+      "id": "SUB013",
+      "categoryId": "CAT005",
+      "name": "4K OLED & QLED TVs",
+      "slug": "4k-oled-qled-tvs",
+      "isActive": true
+    },
+    {
+      "id": "SUB014",
+      "categoryId": "CAT005",
+      "name": "Smart LED TVs",
+      "slug": "smart-led-tvs",
+      "isActive": true
+    },
+    {
+      "id": "SUB015",
+      "categoryId": "CAT005",
+      "name": "Soundbars & Streaming",
+      "slug": "soundbars-streaming",
+      "isActive": true
+    },
+    {
+      "id": "SUB016",
+      "categoryId": "CAT006",
+      "name": "Washing Machines",
+      "slug": "washing-machines",
+      "isActive": true
+    },
+    {
+      "id": "SUB017",
+      "categoryId": "CAT006",
+      "name": "Refrigerators & ACs",
+      "slug": "refrigerators-acs",
+      "isActive": true
+    },
+    {
+      "id": "SUB018",
+      "categoryId": "CAT006",
+      "name": "Kitchen & Air Care",
+      "slug": "kitchen-air-care",
+      "isActive": true
+    },
+    {
+      "id": "SUB019",
+      "categoryId": "CAT007",
+      "name": "Casual & Formal Shirts",
+      "slug": "casual-formal-shirts",
+      "isActive": true
+    },
+    {
+      "id": "SUB020",
+      "categoryId": "CAT007",
+      "name": "T-Shirts & Polos",
+      "slug": "tshirts-polos",
+      "isActive": true
+    },
+    {
+      "id": "SUB021",
+      "categoryId": "CAT007",
+      "name": "Jackets & Menswear Essentials",
+      "slug": "jackets-menswear-essentials",
+      "isActive": true
+    },
+    {
+      "id": "SUB022",
+      "categoryId": "CAT008",
+      "name": "Dresses & Eveningwear",
+      "slug": "dresses-eveningwear",
+      "isActive": true
+    },
+    {
+      "id": "SUB023",
+      "categoryId": "CAT008",
+      "name": "Tops & Everyday Wear",
+      "slug": "tops-everyday-wear",
+      "isActive": true
+    },
+    {
+      "id": "SUB024",
+      "categoryId": "CAT008",
+      "name": "Handbags & Fashion Jewellery",
+      "slug": "handbags-fashion-jewellery",
+      "isActive": true
+    },
+    {
+      "id": "SUB025",
+      "categoryId": "CAT009",
+      "name": "Boys & Girls Apparel",
+      "slug": "boys-girls-apparel",
+      "isActive": true
+    },
+    {
+      "id": "SUB026",
+      "categoryId": "CAT009",
+      "name": "Winter Hoodies & Jackets",
+      "slug": "winter-hoodies-jackets",
+      "isActive": true
+    },
+    {
+      "id": "SUB027",
+      "categoryId": "CAT009",
+      "name": "Kids Shoes & School Bags",
+      "slug": "kids-shoes-school-bags",
+      "isActive": true
+    },
+    {
+      "id": "SUB028",
+      "categoryId": "CAT010",
+      "name": "Men's Sneakers & Sports Shoes",
+      "slug": "mens-sneakers-sports",
+      "isActive": true
+    },
+    {
+      "id": "SUB029",
+      "categoryId": "CAT010",
+      "name": "Women's Heels & Flats",
+      "slug": "womens-heels-flats",
+      "isActive": true
+    },
+    {
+      "id": "SUB030",
+      "categoryId": "CAT010",
+      "name": "Training & Casual Footwear",
+      "slug": "training-casual-footwear",
+      "isActive": true
+    },
+    {
+      "id": "SUB031",
+      "categoryId": "CAT011",
+      "name": "Makeup & Cosmetics",
+      "slug": "makeup-cosmetics",
+      "isActive": true
+    },
+    {
+      "id": "SUB032",
+      "categoryId": "CAT011",
+      "name": "Skincare & Body Care",
+      "slug": "skincare-body-care",
+      "isActive": true
+    },
+    {
+      "id": "SUB033",
+      "categoryId": "CAT011",
+      "name": "Luxury Fragrances",
+      "slug": "luxury-fragrances",
+      "isActive": true
+    },
+    {
+      "id": "SUB034",
+      "categoryId": "CAT012",
+      "name": "Cookware & Kitchen Tools",
+      "slug": "cookware-kitchen-tools",
+      "isActive": true
+    },
+    {
+      "id": "SUB035",
+      "categoryId": "CAT012",
+      "name": "Small Kitchen Appliances",
+      "slug": "small-kitchen-appliances",
+      "isActive": true
+    },
+    {
+      "id": "SUB036",
+      "categoryId": "CAT012",
+      "name": "Home Decor & Lighting",
+      "slug": "home-decor-lighting",
+      "isActive": true
+    },
+    {
+      "id": "SUB037",
+      "categoryId": "CAT013",
+      "name": "Living Room Sofas",
+      "slug": "living-room-sofas",
+      "isActive": true
+    },
+    {
+      "id": "SUB038",
+      "categoryId": "CAT013",
+      "name": "Bedroom & Storage",
+      "slug": "bedroom-storage",
+      "isActive": true
+    },
+    {
+      "id": "SUB039",
+      "categoryId": "CAT013",
+      "name": "Study & Office Chairs",
+      "slug": "study-office-chairs",
+      "isActive": true
+    },
+    {
+      "id": "SUB040",
+      "categoryId": "CAT014",
+      "name": "Fresh Fruits & Vegetables",
+      "slug": "fresh-fruits-vegetables",
+      "isActive": true
+    },
+    {
+      "id": "SUB041",
+      "categoryId": "CAT014",
+      "name": "Staples, Oils & Honey",
+      "slug": "staples-oils-honey",
+      "isActive": true
+    },
+    {
+      "id": "SUB042",
+      "categoryId": "CAT014",
+      "name": "Beverages & Health Nutrition",
+      "slug": "beverages-health-nutrition",
+      "isActive": true
+    },
+    {
+      "id": "SUB043",
+      "categoryId": "CAT015",
+      "name": "Cricket & Racquet Sports",
+      "slug": "cricket-racquet-sports",
+      "isActive": true
+    },
+    {
+      "id": "SUB044",
+      "categoryId": "CAT015",
+      "name": "Team Sports Gear",
+      "slug": "team-sports-gear",
+      "isActive": true
+    },
+    {
+      "id": "SUB045",
+      "categoryId": "CAT015",
+      "name": "Golf & Training Accessories",
+      "slug": "golf-training-accessories",
+      "isActive": true
+    },
+    {
+      "id": "SUB046",
+      "categoryId": "CAT016",
+      "name": "Bestselling Books & Fiction",
+      "slug": "bestselling-books-fiction",
+      "isActive": true
+    },
+    {
+      "id": "SUB047",
+      "categoryId": "CAT016",
+      "name": "Notebooks & Journals",
+      "slug": "notebooks-journals",
+      "isActive": true
+    },
+    {
+      "id": "SUB048",
+      "categoryId": "CAT016",
+      "name": "Pens, Art & Calculators",
+      "slug": "pens-art-calculators",
+      "isActive": true
+    },
+    {
+      "id": "SUB049",
+      "categoryId": "CAT017",
+      "name": "Consoles & Controllers",
+      "slug": "consoles-controllers",
+      "isActive": true
+    },
+    {
+      "id": "SUB050",
+      "categoryId": "CAT017",
+      "name": "Building Blocks & RC Toys",
+      "slug": "building-blocks-rc-toys",
+      "isActive": true
+    },
+    {
+      "id": "SUB051",
+      "categoryId": "CAT017",
+      "name": "Board Games & Puzzles",
+      "slug": "board-games-puzzles",
+      "isActive": true
+    },
+    {
+      "id": "SUB052",
+      "categoryId": "CAT018",
+      "name": "Car Tech & Dashcams",
+      "slug": "car-tech-dashcams",
+      "isActive": true
+    },
+    {
+      "id": "SUB053",
+      "categoryId": "CAT018",
+      "name": "Helmets & Riding Gear",
+      "slug": "helmets-riding-gear",
+      "isActive": true
+    },
+    {
+      "id": "SUB054",
+      "categoryId": "CAT018",
+      "name": "Car Care & Utilities",
+      "slug": "car-care-utilities",
+      "isActive": true
+    },
+    {
+      "id": "SUB055",
+      "categoryId": "CAT019",
+      "name": "Men's Analog & Chronographs",
+      "slug": "mens-analog-chronographs",
+      "isActive": true
+    },
+    {
+      "id": "SUB056",
+      "categoryId": "CAT019",
+      "name": "Women's Dress Watches",
+      "slug": "womens-dress-watches",
+      "isActive": true
+    },
+    {
+      "id": "SUB057",
+      "categoryId": "CAT019",
+      "name": "Sunglasses & Eyewear",
+      "slug": "sunglasses-eyewear",
+      "isActive": true
+    },
+    {
+      "id": "SUB058",
+      "categoryId": "CAT020",
+      "name": "Cabin & Check-in Suitcases",
+      "slug": "cabin-checkin-suitcases",
+      "isActive": true
+    },
+    {
+      "id": "SUB059",
+      "categoryId": "CAT020",
+      "name": "Laptop & Travel Backpacks",
+      "slug": "laptop-travel-backpacks",
+      "isActive": true
+    },
+    {
+      "id": "SUB060",
+      "categoryId": "CAT020",
+      "name": "Trekking & Duffel Bags",
+      "slug": "trekking-duffel-bags",
+      "isActive": true
+    }
+  ],
+  "brands": [
+    {
+      "id": "BR001",
+      "name": "Apple",
+      "slug": "apple",
+      "description": "Flagship smartphones, laptops, tablets, and audio wearables.",
+      "isActive": true
+    },
+    {
+      "id": "BR002",
+      "name": "Samsung",
+      "slug": "samsung",
+      "description": "Galaxy smartphones, QLED TVs, tablets, and smart appliances.",
+      "isActive": true
+    },
+    {
+      "id": "BR003",
+      "name": "OnePlus",
+      "slug": "oneplus",
+      "description": "Fast-charging 5G smartphones, tablets, and TWS audio.",
+      "isActive": true
+    },
+    {
+      "id": "BR004",
+      "name": "Xiaomi",
+      "slug": "xiaomi",
+      "description": "Value-focused 5G smartphones, smart TVs, and home gadgets.",
+      "isActive": true
+    },
+    {
+      "id": "BR005",
+      "name": "Sony",
+      "slug": "sony",
+      "description": "BRAVIA televisions, noise-cancelling audio, and gaming gear.",
+      "isActive": true
+    },
+    {
+      "id": "BR006",
+      "name": "LG",
+      "slug": "lg",
+      "description": "OLED TVs, inverter refrigerators, and front-load washers.",
+      "isActive": true
+    },
+    {
+      "id": "BR007",
+      "name": "HP",
+      "slug": "hp",
+      "description": "Pavilion and Envy laptops plus computing peripherals.",
+      "isActive": true
+    },
+    {
+      "id": "BR008",
+      "name": "Dell",
+      "slug": "dell",
+      "description": "XPS ultrabooks, Inspiron notebooks, and UltraSharp monitors.",
+      "isActive": true
+    },
+    {
+      "id": "BR009",
+      "name": "Lenovo",
+      "slug": "lenovo",
+      "description": "Yoga 2-in-1s, ThinkPad business laptops, and Legion gaming.",
+      "isActive": true
+    },
+    {
+      "id": "BR010",
+      "name": "ASUS",
+      "slug": "asus",
+      "description": "Zenbook creator laptops and ROG performance hardware.",
+      "isActive": true
+    },
+    {
+      "id": "BR011",
+      "name": "boAt",
+      "slug": "boat",
+      "description": "Indian audio lifestyle headphones, earbuds, and soundbars.",
+      "isActive": true
+    },
+    {
+      "id": "BR012",
+      "name": "Logitech",
+      "slug": "logitech",
+      "description": "Mechanical keyboards, wireless mice, and HD webcams.",
+      "isActive": true
+    },
+    {
+      "id": "BR013",
+      "name": "Whirlpool",
+      "slug": "whirlpool",
+      "description": "Home cooling and laundry appliances built for Indian homes.",
+      "isActive": true
+    },
+    {
+      "id": "BR014",
+      "name": "Philips",
+      "slug": "philips",
+      "description": "Kitchen appliances, air fryers, blenders, and personal care.",
+      "isActive": true
+    },
+    {
+      "id": "BR015",
+      "name": "Nike",
+      "slug": "nike",
+      "description": "Performance running sneakers and athletic footwear.",
+      "isActive": true
+    },
+    {
+      "id": "BR016",
+      "name": "Adidas",
+      "slug": "adidas",
+      "description": "Everyday trainers, sportswear, and fitness accessories.",
+      "isActive": true
+    },
+    {
+      "id": "BR017",
+      "name": "Puma",
+      "slug": "puma",
+      "description": "Streetwear sneakers, tees, and training footwear.",
+      "isActive": true
+    },
+    {
+      "id": "BR018",
+      "name": "Levi's",
+      "slug": "levis",
+      "description": "Classic denim, casual shirts, and wardrobe staples.",
+      "isActive": true
+    },
+    {
+      "id": "BR019",
+      "name": "Fabindia",
+      "slug": "fabindia",
+      "description": "Contemporary cotton apparel and crafted ethnic wear.",
+      "isActive": true
+    },
+    {
+      "id": "BR020",
+      "name": "Lakme",
+      "slug": "lakme",
+      "description": "Color cosmetics, foundations, and skincare essentials.",
+      "isActive": true
+    },
+    {
+      "id": "BR021",
+      "name": "Prestige",
+      "slug": "prestige",
+      "description": "Indian cookware, induction stoves, and kitchen appliances.",
+      "isActive": true
+    },
+    {
+      "id": "BR022",
+      "name": "Urban Ladder",
+      "slug": "urban-ladder",
+      "description": "Modern living room sofas, beds, and ergonomic study furniture.",
+      "isActive": true
+    },
+    {
+      "id": "BR023",
+      "name": "Tata Sampann",
+      "slug": "tata-sampann",
+      "description": "Unpolished pulses, spices, oils, and everyday pantry staples.",
+      "isActive": true
+    },
+    {
+      "id": "BR024",
+      "name": "Yonex",
+      "slug": "yonex",
+      "description": "Badminton racquets, shuttlecocks, and court gear.",
+      "isActive": true
+    },
+    {
+      "id": "BR025",
+      "name": "Penguin India",
+      "slug": "penguin-india",
+      "description": "Bestselling Indian and international fiction & non-fiction.",
+      "isActive": true
+    },
+    {
+      "id": "BR026",
+      "name": "Titan",
+      "slug": "titan",
+      "description": "Analog wristwatches, chronographs, and eyewear.",
+      "isActive": true
+    },
+    {
+      "id": "BR027",
+      "name": "American Tourister",
+      "slug": "american-tourister",
+      "description": "Durable polycarbonate trolley luggage and travel packs.",
+      "isActive": true
+    },
+    {
+      "id": "BR028",
+      "name": "Bosch",
+      "slug": "bosch",
+      "description": "Automotive accessories, tire inflators, and home washers.",
+      "isActive": true
+    },
+    {
+      "id": "BR029",
+      "name": "Wildcraft",
+      "slug": "wildcraft",
+      "description": "All-weather backpacks, trekking rucksacks, and travel gear.",
+      "isActive": true
+    },
+    {
+      "id": "BR030",
+      "name": "Nintendo",
+      "slug": "nintendo",
+      "description": "Portable handheld gaming consoles and family games.",
+      "isActive": true
+    }
+  ],
+  "sellers": [
+    {
+      "id": "SEL001",
+      "name": "NovaCart Direct",
+      "rating": 4.9,
+      "description": "Official NovaCart first-party fulfillment partner for electronics and essentials.",
+      "isActive": true
+    },
+    {
+      "id": "SEL002",
+      "name": "Appario Demo Retail",
+      "rating": 4.7,
+      "description": "High-volume consumer electronics, laptops, and smartphone distributor.",
+      "isActive": true
+    },
+    {
+      "id": "SEL003",
+      "name": "Cloudtail India Demo",
+      "rating": 4.6,
+      "description": "Curated selection across home appliances, kitchen, and daily essentials.",
+      "isActive": true
+    },
+    {
+      "id": "SEL004",
+      "name": "SuperComNet Demo",
+      "rating": 4.5,
+      "description": "Authorized mobile and computing partner with fast metro dispatch.",
+      "isActive": true
+    },
+    {
+      "id": "SEL005",
+      "name": "Lifestyle Studio Demo",
+      "rating": 4.6,
+      "description": "Apparel, footwear, watches, and fashion accessories specialist.",
+      "isActive": true
+    },
+    {
+      "id": "SEL006",
+      "name": "HomeCraft India",
+      "rating": 4.7,
+      "description": "Solid wood furniture, decor, lighting, and kitchenware curators.",
+      "isActive": true
+    },
+    {
+      "id": "SEL007",
+      "name": "FreshBasket Direct",
+      "rating": 4.8,
+      "description": "Fresh groceries, organic honey, coffee, and household pantry supplies.",
+      "isActive": true
+    },
+    {
+      "id": "SEL008",
+      "name": "PlayGear & Auto Hub",
+      "rating": 4.5,
+      "description": "Books, stationery, gaming hardware, sports, and automotive gear.",
+      "isActive": true
+    }
+  ]
+}

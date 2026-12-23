@@ -1,0 +1,41 @@
+/* ==========================================================================
+   Print Styles for Printable Invoices
+   ========================================================================== */
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    padding-bottom: 0 !important;
+  }
+
+  .nc-no-print,
+  header,
+  footer,
+  nav,
+  .nc-mobile-bottom-nav,
+  .nc-utility-bar,
+  .nc-subnav {
+    display: none !important;
+  }
+
+  .nc-invoice-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+}
+@media print {
+  aside,
+  .nc-no-print {
+    display: none !important;
+  }
+  section.col-lg-9 {
+    width: 100% !important;
+  }
+  .table-responsive {
+    overflow: visible;
+  }
+}
